@@ -1,0 +1,15 @@
+# Core
+torch>=2.1
+torchvision>=0.16
+scikit-learn>=1.3
+numpy>=1.24
+matplotlib>=3.7
+
+# Interactive embedding exploration (optional)
+fiftyone>=0.23
+
+# Notebooks (optional)
+jupyterlab>=4.0
+
+# The Clay backbone itself is installed separately from source; see setup_clay.sh.
+# It pulls in einops, timm and pyyaml as transitive dependencies.

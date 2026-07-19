@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Clay model weights and source (fetched via setup_clay.sh)
+clay-model/
+clay-v1.5.ckpt
+
+# Datasets (downloaded automatically by torchvision)
+data/
+
+# Generated artifacts
+*.npz
+viz/
+results_*.json
+*.ckpt
+
+# FiftyOne local database
+.fiftyone_db/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
